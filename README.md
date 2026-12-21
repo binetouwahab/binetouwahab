@@ -37,7 +37,7 @@
 <a href="mailto:aminatoubinetouwahabndiaye@esp.sn"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://wa.me/221773102331"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 <a href="https://www.kaggle.com/aminatoubinetouwn"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-<a href="https://https://aminatoundiaye.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-F5C542?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
+<a href="//https://aminatoundiaye.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-F5C542?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
 
 </div>
 
